@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       full_matrix:
-        description: Also test on macOS and Windows (automatic on public repos)
+        description: Also test on Windows (automatic on public repos)
         type: boolean
         default: false
 
@@ -42,14 +42,15 @@ jobs:
   # handling differ there.
   test:
     name: test (${{ matrix.os }})
-    # A private repo pays 10x for macOS and 2x for Windows minutes: there this
-    # runs only when dispatched with full_matrix.
+    # A private repo pays 2x for Windows minutes: there this
+    # runs only when dispatched with full_matrix. macOS runs nightly in macos.yml: its queue can
+    # hold a push for many minutes, and nothing here needs it to merge.
     if: ${{ !github.event.repository.private || inputs.full_matrix }}
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [windows-latest]
     steps:
       - uses: actions/checkout@v7
       - uses: dtolnay/rust-toolchain@stable
