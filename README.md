@@ -1,7 +1,7 @@
 # DroidKraft 🤖
 
 [![Crates.io](https://img.shields.io/crates/v/droidkraft-tui.svg)](https://crates.io/crates/droidkraft-tui)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
 [![Release](https://github.com/sorinirimies/droidkraft/actions/workflows/release.yml/badge.svg)](https://github.com/sorinirimies/droidkraft/actions/workflows/release.yml)
 [![CI](https://github.com/sorinirimies/droidkraft/actions/workflows/ci.yml/badge.svg)](https://github.com/sorinirimies/droidkraft/actions/workflows/ci.yml)
 [![TUI installs](https://img.shields.io/crates/d/droidkraft-tui?label=droidkraft-tui%20installs&logo=rust&color=orange)](https://crates.io/crates/droidkraft-tui)
@@ -178,4 +178,4 @@ just previews                     # re-record the preview GIFs (needs vhs + a de
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+GPL-3.0-or-later. See [LICENSE](LICENSE).

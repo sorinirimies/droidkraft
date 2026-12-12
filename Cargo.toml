@@ -22,7 +22,7 @@ version      = "2.3.0"
 edition    = "2024"
 rust-version = "1.91"
 authors    = ["Sorin Albu-Irimies <mihaiirimies@gmail.com>"]
-license    = "MIT"
+license    = "GPL-3.0-or-later"
 repository = "https://github.com/sorinirimies/droidkraft"
 homepage   = "https://github.com/sorinirimies/droidkraft"
 
