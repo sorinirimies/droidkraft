@@ -1,7 +1,7 @@
 # DroidKraft 🤖
 
 [![Crates.io](https://img.shields.io/crates/v/droidkraft-tui.svg)](https://crates.io/crates/droidkraft-tui)
-[![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE)
 [![Release](https://github.com/sorinirimies/droidkraft/actions/workflows/release.yml/badge.svg)](https://github.com/sorinirimies/droidkraft/actions/workflows/release.yml)
 [![CI](https://github.com/sorinirimies/droidkraft/actions/workflows/ci.yml/badge.svg)](https://github.com/sorinirimies/droidkraft/actions/workflows/ci.yml)
 [![TUI installs](https://img.shields.io/crates/d/droidkraft-tui?label=droidkraft-tui%20installs&logo=rust&color=orange)](https://crates.io/crates/droidkraft-tui)
@@ -178,4 +178,6 @@ just previews                     # re-record the preview GIFs (needs vhs + a de
 
 ## License
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+Licensed under either of [Apache License 2.0](LICENSE-APACHE) or [MIT license](LICENSE) at your option.
+
+Unless you explicitly state otherwise, any contribution intentionally submitted for inclusion in this work, as defined in the Apache-2.0 license, shall be dual licensed as above, without any additional terms or conditions.
