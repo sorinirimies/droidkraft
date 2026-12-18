@@ -4,6 +4,59 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [2.3.1](https://github.com/sorinirimies/droidkraft/compare/v2.3.0...v2.3.1) — 2026-12-18
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-18 ([`8695ca4`](https://github.com/sorinirimies/droidkraft/commit/8695ca41c2bfd02f1c1746217847cadf9a8bc95b))
+- Nightly cargo update 2026-12-17 ([`884f040`](https://github.com/sorinirimies/droidkraft/commit/884f040db9fea707c57b036e9fa9d4c543b49ff2))
+- Nightly cargo update 2026-12-16 ([`7b5dec2`](https://github.com/sorinirimies/droidkraft/commit/7b5dec2675f96ade69990b0047ea94690ab301dc))
+- Nightly cargo update 2026-12-15 ([`d15d1a0`](https://github.com/sorinirimies/droidkraft/commit/d15d1a0070b5b1f3bff0f856116a12e15d6fee4d))
+- Nightly cargo update 2026-12-14 ([`4f81771`](https://github.com/sorinirimies/droidkraft/commit/4f81771710a80cc8ffc83ab64c847ac7c4d35a61))
+- Nightly cargo update 2026-12-13 ([`5393d2b`](https://github.com/sorinirimies/droidkraft/commit/5393d2b4a3b2797aa08a5c2fe49d9ac3a5e0c3c7))
+- Nightly cargo update 2026-12-12 ([`27ba971`](https://github.com/sorinirimies/droidkraft/commit/27ba9714c890f4c2209d4b2b87975afefc9aec07))
+- Nightly cargo update 2026-12-11 ([`06f48eb`](https://github.com/sorinirimies/droidkraft/commit/06f48eb333532017b89be514ce52a60764fb24fc))
+- Nightly cargo update 2026-12-10 ([`3d88991`](https://github.com/sorinirimies/droidkraft/commit/3d8899100f9e7374aee14295de0c46d8eab26e7a))
+- Nightly cargo update 2026-12-09 ([`3b6b031`](https://github.com/sorinirimies/droidkraft/commit/3b6b031775c7e8595bb4973b3b9ebbf402b88b4e))
+- Nightly cargo update 2026-12-05 ([`5bf25b9`](https://github.com/sorinirimies/droidkraft/commit/5bf25b96403878e63af33280a5157809e1846b2b))
+- Nightly cargo update 2026-12-04 ([`0ddf1bd`](https://github.com/sorinirimies/droidkraft/commit/0ddf1bd6b8df519877727ca20a112de5a11d9bee))
+- Nightly cargo update 2026-12-02 ([`7e3fc48`](https://github.com/sorinirimies/droidkraft/commit/7e3fc48338f094d9ebf2e46ab30098b738cc9a7d))
+- Nightly cargo update 2026-12-01 ([`1ebfe09`](https://github.com/sorinirimies/droidkraft/commit/1ebfe09c3b12cff82a04639b6d9ed24fb6a4005a))
+- Nightly cargo update 2026-11-30 ([`3a8b54d`](https://github.com/sorinirimies/droidkraft/commit/3a8b54da1bc79dff528125201c300c2434f3835c))
+- Nightly cargo update 2026-11-29 ([`2ed6683`](https://github.com/sorinirimies/droidkraft/commit/2ed66834b6187da4525755c943e22b0ffe0aa086))
+- Nightly cargo update 2026-11-28 ([`76bcc32`](https://github.com/sorinirimies/droidkraft/commit/76bcc3285a83dd7ce463261c990bb6122e1cb0ac))
+- Nightly cargo update 2026-11-27 ([`93f1d5f`](https://github.com/sorinirimies/droidkraft/commit/93f1d5f6ff1b94adc26c71ebea5bf88535f09070))
+- Nightly cargo update 2026-11-26 ([`5923700`](https://github.com/sorinirimies/droidkraft/commit/5923700ab4a9c38ff1706f51d32a81a4e508a9d1))
+- Nightly cargo update 2026-11-24 ([`6882912`](https://github.com/sorinirimies/droidkraft/commit/6882912eebf9106df6eb180f80b10ab18605e649))
+- Nightly cargo update 2026-11-24 ([`514eece`](https://github.com/sorinirimies/droidkraft/commit/514eecec54d0cdeb0d1acc235c15f4c69b1c7c2e))
+- Update cookie/url/rustix for RUSTSEC-2026-0594, -0592, -0486 ([`0ad7974`](https://github.com/sorinirimies/droidkraft/commit/0ad797450f779dde9dffa09713877a926a11c818))
+- Nightly cargo update 2026-11-18 ([`2dbe697`](https://github.com/sorinirimies/droidkraft/commit/2dbe697b4516140895c0092c19295a64d6896ba0))
+- Nightly cargo update 2026-11-17 ([`4bf3968`](https://github.com/sorinirimies/droidkraft/commit/4bf39685a9b1ca8526990b8c69592537e9b45a79))
+- Nightly cargo update 2026-11-16 ([`f0750e7`](https://github.com/sorinirimies/droidkraft/commit/f0750e7f40f6f19c9214ac43347b78c70a2ea7f4))
+- Nightly cargo update 2026-11-15 ([`c87315f`](https://github.com/sorinirimies/droidkraft/commit/c87315f2e93412c9b1b43f2c2974406fd1c83ecd))
+- Nightly cargo update 2026-11-14 ([`b606a86`](https://github.com/sorinirimies/droidkraft/commit/b606a86d83d11106037f6078865802a8a97ae791))
+- Nightly cargo update 2026-11-13 ([`50e70a3`](https://github.com/sorinirimies/droidkraft/commit/50e70a3d8dfba7efdf97e5a40442fe87756002a6))
+- Nightly cargo update 2026-11-12 ([`43c1753`](https://github.com/sorinirimies/droidkraft/commit/43c1753a46407b8019e89b6af053a11fc476d4fc))
+- Nightly cargo update 2026-11-11 ([`c7cd4df`](https://github.com/sorinirimies/droidkraft/commit/c7cd4df9ca445e779b243c8656412cb0223689f0))
+- Nightly cargo update 2026-11-10 ([`38197c6`](https://github.com/sorinirimies/droidkraft/commit/38197c654313cf7d16a9e211c5c1738300ee5b42))
+- Nightly cargo update 2026-11-09 ([`1c270b9`](https://github.com/sorinirimies/droidkraft/commit/1c270b935f5ef945aca581386eddd996b36c5af2))
+- Nightly cargo update 2026-11-08 ([`c137b23`](https://github.com/sorinirimies/droidkraft/commit/c137b239bf7794ce423f0ebea17ddd22198feb95))
+
+### 🔄 CI and release
+
+- Fix workflow parity tests for the Codeberg mirror; deps: serde_json 1.0.157 ([`ba50edd`](https://github.com/sorinirimies/droidkraft/commit/ba50edda7eec868d1bf60d2315fae757cd3f4baf))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`2eac7a5`](https://github.com/sorinirimies/droidkraft/commit/2eac7a50ae720fa1a254f8a17674ac3edeede4f7))
+- Mirror the default branch and tags to Codeberg ([`f23bc3c`](https://github.com/sorinirimies/droidkraft/commit/f23bc3cd8513cf62b530a647c34a95070be863b8))
+- Run macOS nightly in macos.yml, not on every push ([`32c787f`](https://github.com/sorinirimies/droidkraft/commit/32c787fed2dad470b820c779a649207e9ceda3a6))
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`0e249ea`](https://github.com/sorinirimies/droidkraft/commit/0e249ea44fc2650376edcfe58463231ee1130512))
+- Open an issue when the nightly fails; fix header comment ([`335a74f`](https://github.com/sorinirimies/droidkraft/commit/335a74f0a29dc83c7e5f4bcae35319c97cdb0b25))
+
+### 🔧 Chores
+
+- **license:** Add the Apache-2.0 license text ([`ff6d58d`](https://github.com/sorinirimies/droidkraft/commit/ff6d58da2906489c8c48649cd77da7327478d293))
+- **license:** Back to MIT OR Apache-2.0 ([`a9e7188`](https://github.com/sorinirimies/droidkraft/commit/a9e71886dc1b875826879f344af5bda137bb5539))
+- **license:** Relicense to GPL-3.0-or-later ([`578cd15`](https://github.com/sorinirimies/droidkraft/commit/578cd154c06d9f8f90bf81b8ead758af75e84714))
+
 ## [2.3.0](https://github.com/sorinirimies/droidkraft/compare/v2.2.3...v2.3.0) — 2026-11-07
 
 ### ✨ Features
